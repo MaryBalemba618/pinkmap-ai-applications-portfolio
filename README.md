@@ -12,7 +12,7 @@ I worked on PinkMap, a four-person capstone that helps Houston students and resi
 | **Model training and evaluation** | [Notebook 3 · Compare regression models](03_Evaluate_Delay_Models.ipynb) |
 | **Application and testing** | [MVP and weather experiments](03_PROTOTYPE_AND_TESTING.md) · [Prototype source and tests](PinkMap_Prototype_Work.zip) |
 | **Topic notes and resources** | [ML, mapping, and privacy notes](02_COURSE_NOTES_AND_RESOURCES.md) |
-| **Employer presentation** | [Five-slide presentation handout](04_PRESENTATION_HANDOUT.md) |
+| **Employer presentation** | [5-slide presentation (PDF)](Mary_Balemba_PinkMap_AI_Applications_Portfolio.pdf) · [Presentation handout](04_PRESENTATION_HANDOUT.md) |
 
 ## Try the notebooks
 
